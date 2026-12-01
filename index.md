@@ -58,7 +58,12 @@ The event is open to academic, industry, and public sector researchers and pract
 <tr>
   <td>11:15–12:15</td>
   <td></td>
-  <td>Invited keynote: <b><a target="_blank" href="https://people.eecs.berkeley.edu/~sanjamg/">Sanjam Garg</a></b>, UC Berkeley.
+  <td>Invited keynote: <b><a target="_blank" href="https://people.eecs.berkeley.edu/~sanjamg/">Sanjam Garg</a></b>, UC Berkeley.<br>
+  <i>Witness encryption meets Bitcoin: verifying proofs 1000x cheaper</i>
+  <details>
+  <summary>Abstract</summary>
+    Bitcoin’s script language is too limited to verify a succinct proof directly. BitVM-style protocols work around this by moving verification off-chain and using the chain only to settle disputes, but the most efficient of them require garbled circuits of about 42 GiB each. This talk describes BABE, which keeps the low on-chain cost and reduces off-chain storage and setup by three orders of magnitude. The main tool is a witness encryption scheme for linear pairing relations, used to verify Groth16 proofs. The non-linear part of the verification is handled by a two-party computation built around a small garbled circuit for elliptic-curve scalar multiplication. Along the way, I will discuss how witness encryption went from a theoretical object to something that runs in this setting. Joint work with Dimitris Kolonelos, Mikhail Sergeevitch, Srivatsan Sridhar and David Tse.
+  </details>
   </td>
 </tr>
 
@@ -72,7 +77,7 @@ The event is open to academic, industry, and public sector researchers and pract
   <td>13:45–14:30</td>
   <td></td>
   <td><b>Shane Kelly</b>, DigiCert.<br>
-  <i>From Leaf to Root: A Merkle Tree Certificate Talk</i>
+  <i>From leaf to root: a Merkle Tree Certificate talk</i>
   <details>
   <summary>Abstract</summary>
     This talk will cover Merkle Tree Certificates (MTCs) from the ground up. We'll start with an overview of why we're talking about them then dive right into the underlying data structures and algorithms. We'll top it off with discussion of how this affects PKI infrastructure and cover a couple open MTC related questions.
