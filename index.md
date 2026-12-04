@@ -32,7 +32,7 @@ The event is open to academic, industry, and public sector researchers and pract
 <h2>Program</h2>
 <table class="program-table">
 <tr>
-  <td>09:40–10:00</td>
+  <td>9:40–10:00</td>
   <td></td>
   <td>Registration</td>
 </tr>
@@ -68,13 +68,13 @@ The event is open to academic, industry, and public sector researchers and pract
 </tr>
 
 <tr>
-  <td>12:15–13:45</td>
+  <td>12:15–1:30</td>
   <td></td>
   <td>Lunch</td>
 </tr>
 
 <tr>
-  <td>13:45–14:30</td>
+  <td>1:30–2:10</td>
   <td></td>
   <td><b>Shane Kelly</b>, DigiCert.<br>
   <i>From leaf to root: a Merkle Tree Certificate talk</i>
@@ -86,7 +86,22 @@ The event is open to academic, industry, and public sector researchers and pract
 </tr>
 
 <tr>
-  <td>14:30–15:15</td>
+  <td>2:10–2:40</td>
+  <td></td>
+  <td><b>Panel discussion: Cryptanalysis and accelerating the post-quantum transition</b></td>
+  <!--
+  Panelists: Mike Brown (Polar Analysis), Jim Goodman (Crypto4A Technologies, Inc.), David Jao (University of Waterloo), Sam Jaques (University of Waterloo)
+  -->
+</tr>
+
+<tr>
+  <td>2:40–3:10</td>
+  <td></td>
+  <td>Coffee break</td>
+</tr>
+
+<tr>
+  <td>3:10–3:40</td>
   <td></td>
   <td><b>Ratnakar Medepalli</b>, Tata Institute of Fundamental Research (research visitor University of Toronto).<br>
   <i>Round-optimal black-box MPC in the plain model from minimal assumptions</i>
@@ -98,13 +113,7 @@ The event is open to academic, industry, and public sector researchers and pract
 </tr>
 
 <tr>
-  <td>15:15–15:45</td>
-  <td></td>
-  <td>Coffee break</td>
-</tr>
-
-<tr>
-  <td>15:45–16:30</td>
+  <td>3:40–4:30</td>
   <td></td>
   <td><b><a target="_blank" href="https://jonasjanneck.org/">Jonas Janneck</a></b>, University of Waterloo.<br>
   <i>Signature combiners and strong unforgeability</i>
