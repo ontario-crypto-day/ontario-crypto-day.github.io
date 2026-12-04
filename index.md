@@ -88,10 +88,9 @@ The event is open to academic, industry, and public sector researchers and pract
 <tr>
   <td>2:10–2:40</td>
   <td></td>
-  <td><b>Panel discussion: Cryptanalysis and accelerating the post-quantum transition</b></td>
-  <!--
-  Panelists: Mike Brown (Polar Analysis), Jim Goodman (Crypto4A Technologies, Inc.), David Jao (University of Waterloo), Sam Jaques (University of Waterloo)
-  -->
+  <td><b>Panel discussion: Cryptanalysis and accelerating the post-quantum transition</b><br>
+  Panelists: Mike Brown (Polar Analysis), Sanjam Garg (UC Berkeley), Jim Goodman (Crypto4A Technologies, Inc.), David Jao (University of Waterloo), Sam Jaques (University of Waterloo)
+  </td>
 </tr>
 
 <tr>
