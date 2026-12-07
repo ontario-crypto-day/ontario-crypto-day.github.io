@@ -159,3 +159,5 @@ Ontario Cryptography Day is made possible with the financial support of the Univ
 
 <a href="https://uwaterloo.ca/institute-for-quantum-computing/"><img src="images/logos/iqc.png" alt="IQC logo" style="width: 400px;"></a>
 <a href="https://uwaterloo.ca/cryptoworks/"><img src="images/logos/cryptoworks21.png" alt="CryptoWorks21 logo" style="width: 400px;"></a>
+
+We acknowledge the support of the Natural Sciences and Engineering Research Council of Canada (NSERC).
