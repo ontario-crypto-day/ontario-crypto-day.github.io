@@ -8,10 +8,10 @@ feature_row:
   - title: "University of Waterloo"
     excerpt: "Institute for Quantum Computing, QNC 0101"
   - title: "Registration"
-    # excerpt: "Registration will open closer to the event"
-    url: "https://forms.cloud.microsoft/r/M0FqgZBfqW"
-    btn_label: "Register now"
-    btn_class: "btn btn--success"
+    excerpt: "Registration is now closed"
+    #url: "https://forms.cloud.microsoft/r/M0FqgZBfqW"
+    #btn_label: "Register now"
+    #btn_class: "btn btn--success"
 header:
   # overlay_color: "#3b9cba"
   overlay_image: /images/campus-waterloo-qnc2.jpg
